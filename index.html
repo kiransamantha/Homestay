@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honey Green Acres Homestay — Chikmagalur</title>
+<meta name="description" content="Honey Green Acres Homestay in Kumaragiri, Halasabalu, Mallenahalli, Chikmagalur — cottages and dormitories in a coffee estate, a kids' pool, a dining hall, and evenings that light up the whole garden.">
+<meta name="theme-color" content="#1F2E22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231F2E22'/%3E%3Cpath d='M19 38C24 28 30 23 38 20C38 28 34 38 25 43C22 44 20 42 19 38Z' fill='%23AEC7A2'/%3E%3Ccircle cx='41' cy='34' r='6' fill='%23DDA478'/%3E%3C/svg%3E">
+<!-- Link preview (WhatsApp / Facebook). After deploying, replace __SITE_URL__ below with the live address, e.g. https://honeygreenacres.netlify.app -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Honey Green Acres Homestay — Chikmagalur">
+<meta property="og:description" content="Cottages and dormitories inside a coffee estate in Chikmagalur — kids' pool, dining hall, bonfire evenings.">
+<meta property="og:image" content="__SITE_URL__/images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#FAF6EC;
+    --ivory-deep:#F0E8D6;
+    --forest-900:#1F2E22;
+    --forest-800:#28402C;
+    --forest-700:#33513A;
+    --forest-500:#5C7F5E;
+    --sage:#AEC7A2;
+    --gold:#C17A4C;
+    --gold-soft:#DDA478;
+    --ink:#26301F;
+    --ink-soft:#57614D;
+    --line:rgba(38,48,31,0.14);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'Work Sans', sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    margin:0;
+    color:var(--forest-900);
+    letter-spacing:-0.01em;
+  }
+  .container{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
+  }
+  section{padding:104px 0;}
+  @media (max-width:720px){
+    section{padding:72px 0;}
+    .container{padding:0 22px;}
+  }
+
+  .eyebrow{
+    display:flex; align-items:center; gap:12px;
+    font-size:0.8rem; letter-spacing:0.14em; color:var(--gold);
+    margin-bottom:20px; font-weight:500;
+  }
+  .eyebrow .rule{width:30px; height:1px; background:var(--gold);}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:9px;
+    padding:15px 28px;
+    font-family:'Work Sans', sans-serif;
+    font-size:0.92rem; font-weight:500;
+    border-radius:999px;
+    border:1px solid transparent;
+    cursor:pointer;
+    transition:transform .25s ease, background .25s ease, border-color .25s ease, color .25s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--gold); color:#fff;}
+  .btn-primary:hover{background:var(--gold-soft);}
+  .btn-ghost{border-color:rgba(255,255,255,0.6); color:#fff;}
+  .btn-ghost:hover{background:rgba(255,255,255,0.12);}
+
+  /* ---------- NAV ---------- */
+  .nav{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:22px 40px;
+    transition:background .35s ease, padding .35s ease, box-shadow .35s ease;
+  }
+  .nav::before{
+    content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+    background:rgba(247,243,232,0.94);
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+    box-shadow:0 1px 0 var(--line);
+    opacity:0; transition:opacity .35s ease;
+  }
+  .nav.solid::before{opacity:1;}
+  .nav.solid{padding:14px 40px;}
+  @media (max-width:600px){
+    .nav, .nav.solid{padding-left:20px; padding-right:20px;}
+  }
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand svg{width:34px; height:34px; flex-shrink:0;}
+  .brand{gap:10px;}
+  .brand-mark{width:46px;height:46px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.14));transition:transform .3s ease,filter .3s ease;}
+  .brand:hover .brand-mark{transform:rotate(-4deg) translateY(-1px);filter:drop-shadow(0 8px 18px rgba(0,0,0,.18));}
+  .brand-lockup{display:flex;flex-direction:column;line-height:1;}
+  .brand-lockup small{font-size:.48rem;letter-spacing:.25em;margin-top:5px;color:rgba(255,255,255,.72);font-family:'Work Sans',sans-serif;font-weight:600;}
+  .nav.solid .brand-lockup small{color:var(--forest-700);}
+.brand-name{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:1.22rem;
+    color:#fff;
+    transition:color .35s ease;
+    white-space:nowrap;
+  }
+  .nav.solid .brand-name{color:var(--forest-900);}
+
+  .nav-links{
+    display:flex; align-items:center; gap:30px;
+    font-size:0.9rem;
+    letter-spacing:0.01em;
+  }
+  .nav-links a{
+    color:#fff; opacity:0.92;
+    transition:color .35s ease, opacity .2s;
+    padding:4px 0;
+    border-bottom:1px solid transparent;
+  }
+  .nav.solid .nav-links a{color:var(--ink);}
+  .nav-links a:hover{opacity:1; border-bottom-color:currentColor;}
+  .nav-cta{
+    background:var(--gold);
+    color:#fff !important;
+    padding:10px 20px;
+    border-radius:999px;
+    font-size:0.86rem;
+    font-weight:500;
+    border-bottom:none !important;
+  }
+  .nav-links a.nav-cta{padding:10px 20px;}
+  .nav-cta:hover{background:var(--gold-soft); opacity:1;}
+
+  .menu-toggle{display:none;}
+  .menu-icon{display:none; flex-direction:column; gap:5px; cursor:pointer; width:26px;}
+  .menu-icon span{display:block; height:2px; background:#fff; transition:transform .3s ease, opacity .3s ease, background .3s ease;}
+  .nav.solid .menu-icon span{background:var(--forest-900);}
+  .menu-toggle:checked ~ .menu-icon span{background:#fff;}
+  .menu-toggle:checked ~ .menu-icon span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .menu-toggle:checked ~ .menu-icon span:nth-child(2){opacity:0;}
+  .menu-toggle:checked ~ .menu-icon span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  .nav-backdrop{display:none;}
+  @media (max-width:900px){
+    .nav-links{
+      position:fixed; top:0; right:0; height:100vh; height:100svh; width:78%; max-width:320px;
+      background:var(--forest-900);
+      flex-direction:column; align-items:flex-start; justify-content:center;
+      gap:26px; padding:40px;
+      transform:translateX(100%);
+      transition:transform .4s cubic-bezier(.22,.68,.36,1);
+      z-index:2;
+    }
+    .nav-links a{color:var(--ivory) !important; font-size:1.1rem; opacity:1;}
+    .menu-toggle:checked ~ .nav-links{transform:translateX(0);}
+    .menu-icon{display:flex; position:relative; z-index:3;}
+    .nav-cta{margin-top:8px;}
+    .nav-backdrop{
+      display:block; position:fixed; inset:0;
+      background:rgba(14,33,23,0.5);
+      opacity:0; pointer-events:none;
+      transition:opacity .35s ease; z-index:1; cursor:default;
+    }
+    .menu-toggle:checked ~ .nav-backdrop{opacity:1; pointer-events:auto;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    height:100vh; height:100svh;
+    min-height:560px;
+    display:flex; align-items:flex-end;
+    overflow:hidden;
+  }
+  @media (max-width:600px){ .hero{min-height:540px;} }
+  .hero-media{position:absolute; inset:0;}
+  .hero-media img{width:100%; height:100%; object-fit:cover; object-position:center 42%;}
+  .hero-media::after{
+    content:"";
+    position:absolute; inset:0;
+    background:
+      linear-gradient(90deg, rgba(8,16,11,0.20) 0%, rgba(8,16,11,0.08) 48%, rgba(8,16,11,0.04) 78%, rgba(8,16,11,0.10) 100%),
+      linear-gradient(180deg, rgba(8,16,11,0.10) 0%, rgba(8,16,11,0.04) 42%, rgba(8,16,11,0.28) 100%);
+  }
+  .hero-content{position:relative; z-index:2; color:#fff; padding-bottom:88px; width:100%;}
+  @media (max-width:600px){ .hero-content{padding-bottom:60px;} }
+  .hero-eyebrow{
+    display:flex; align-items:center; gap:12px;
+    font-size:0.8rem; letter-spacing:0.14em; color:var(--gold-soft); margin-bottom:18px;
+    text-shadow:0 1px 8px rgba(0,0,0,.5);
+  }
+  .hero-eyebrow .rule{width:34px; height:1px; background:var(--gold-soft);}
+  .hero h1{
+    color:#fff; font-size:clamp(2.6rem, 7vw, 5.4rem);
+    font-style:italic; font-weight:500; line-height:0.98;
+    text-shadow:0 2px 5px rgba(0,0,0,.48), 0 10px 26px rgba(0,0,0,.28);
+  }
+  .hero-sub{
+    font-family:'Fraunces', serif; font-style:normal; font-weight:400;
+    font-size:clamp(1.05rem, 2vw, 1.35rem);
+    margin-top:14px; max-width:540px; color:rgba(255,255,255,0.95);
+    text-shadow:0 2px 9px rgba(0,0,0,.45);
+  }
+  .hero-tags{
+    margin-top:32px; display:flex; flex-wrap:wrap; gap:18px;
+    font-size:0.82rem; letter-spacing:0.08em; color:rgba(255,255,255,0.92);
+    text-shadow:0 1px 8px rgba(0,0,0,.55);
+  }
+  .hero-tags span:not(:last-child){padding-right:18px; border-right:1px solid rgba(255,255,255,0.35);}
+  .hero-actions{margin-top:40px; display:flex; gap:16px; flex-wrap:wrap;}
+
+  .hero-eyebrow, .hero h1, .hero-sub, .hero-tags, .hero-actions{
+    opacity:0; animation:fadeUp .9s cubic-bezier(.22,.68,.36,1) forwards;
+  }
+  .hero-eyebrow{animation-delay:.15s;}
+  .hero h1{animation-delay:.32s;}
+  .hero-sub{animation-delay:.52s;}
+  .hero-tags{animation-delay:.7s;}
+  .hero-actions{animation-delay:.86s;}
+  .hero-media img{animation:heroZoom 9s ease-out forwards;}
+  @keyframes heroZoom{ from{transform:scale(1.08);} to{transform:scale(1);} }
+  @keyframes fadeUp{ from{opacity:0; transform:translateY(22px);} to{opacity:1; transform:translateY(0);} }
+  @keyframes fadeIn{ from{opacity:0;} to{opacity:1;} }
+  @keyframes floatY{ 0%,100%{transform:translateY(0);} 50%{transform:translateY(8px);} }
+
+  .scroll-cue{
+    position:absolute; z-index:2; bottom:32px; left:50%; transform:translateX(-50%);
+    display:flex; flex-direction:column; align-items:center; gap:8px;
+    color:rgba(255,255,255,0.75); font-size:0.72rem; letter-spacing:0.12em;
+    opacity:0; animation:fadeIn 1s ease forwards; animation-delay:1.3s;
+  }
+  .scroll-cue svg{width:16px; height:16px; animation:floatY 2.2s ease-in-out infinite;}
+  @media (max-width:600px){ .scroll-cue{display:none;} }
+
+  /* ---------- REVEAL ---------- */
+  .reveal{
+    opacity:0; transform:translateY(28px);
+    transition:opacity .8s cubic-bezier(.22,.68,.36,1), transform .8s cubic-bezier(.22,.68,.36,1);
+  }
+  .reveal.in-view{opacity:1; transform:translateY(0);}
+  .reveal-delay-1.in-view{transition-delay:.08s;}
+  .reveal-delay-2.in-view{transition-delay:.16s;}
+  .reveal-delay-3.in-view{transition-delay:.24s;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .reveal, .hero-eyebrow, .hero h1, .hero-sub, .hero-tags, .hero-actions, .hero-media img, .scroll-cue{
+      animation:none !important; opacity:1 !important; transform:none !important; transition:none !important;
+    }
+  }
+
+  /* ---------- SPLIT FEATURE (welcome / cottages / dine) ---------- */
+  .split{
+    display:grid; grid-template-columns:1.05fr 0.95fr;
+    gap:76px; align-items:center;
+  }
+  .split.reverse > *:first-child{order:2;}
+  .split.reverse > *:last-child{order:1;}
+  @media (max-width:900px){
+    .split, .split.reverse{grid-template-columns:1fr; gap:40px;}
+    .split.reverse > *:first-child{order:1;}
+    .split.reverse > *:last-child{order:2;}
+  }
+  .split h2{font-size:clamp(1.9rem, 3.4vw, 2.7rem); max-width:460px; font-style:italic;}
+  .split p{margin-top:20px; color:var(--ink-soft); font-size:1.03rem; max-width:480px;}
+  .pull{
+    margin-top:26px; font-family:'Fraunces', serif; font-style:italic; font-weight:500;
+    color:var(--forest-700); font-size:1.25rem;
+    border-left:2px solid var(--gold); padding-left:18px;
+  }
+  .split-media{position:relative;}
+  .split-media img{width:100%; height:440px; object-fit:cover; border-radius:16px; transition:transform .7s ease;}
+  .split-media:hover img{transform:scale(1.03);}
+  @media (max-width:600px){ .split-media img{height:300px;} }
+  .split-media .tag{
+    position:absolute; bottom:-22px; left:-22px;
+    background:var(--forest-800); color:var(--ivory);
+    padding:18px 24px;
+    font-family:'Fraunces', serif; font-style:italic; font-size:1rem;
+    max-width:220px; line-height:1.4;
+  }
+  @media (max-width:560px){ .split-media .tag{left:0; bottom:-16px; padding:14px 18px; font-size:0.9rem;} }
+
+  /* duo media (main photo + overlapping accent photo, e.g. Cottages / Dine sections) */
+  .duo-media{position:relative; margin-bottom:34px;}
+  .duo-media .main-photo{width:100%; display:block; object-fit:cover; border-radius:16px; transition:transform .7s ease;}
+  .duo-media .accent-photo{
+    position:absolute; width:44%; right:-16px; bottom:-34px;
+    object-fit:cover; border-radius:16px; border:5px solid var(--ivory);
+    box-shadow:0 22px 44px -14px rgba(14,33,23,0.4);
+    transition:transform .4s ease;
+  }
+  .duo-media:hover .main-photo{transform:scale(1.02);}
+  .duo-media:hover .accent-photo{transform:translateY(-5px);}
+  .single-media{position:relative;}
+  .single-media img{width:100%; display:block; object-fit:cover; border-radius:16px; transition:transform .7s ease; cursor:zoom-in;}
+
+  /* ---------- WHY STAY (eco / calm value props) ---------- */
+  .values{background:var(--forest-900); color:var(--ivory); position:relative; overflow:hidden;}
+  .values .leaf-bg{position:absolute; opacity:0.06; width:520px; height:520px; top:-120px; right:-140px; pointer-events:none;}
+  .values-head{max-width:640px; margin:0 auto 56px; text-align:center;}
+  .values-head h2{color:var(--ivory);}
+  .values-head p{color:var(--sage);}
+  .values-grid{display:grid; grid-template-columns:repeat(4, 1fr); gap:26px; position:relative;}
+  @media (max-width:980px){ .values-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){ .values-grid{grid-template-columns:1fr;} }
+  .value-card{
+    background:rgba(250,246,236,0.05); border:1px solid rgba(250,246,236,0.12);
+    border-radius:20px; padding:34px 28px; transition:transform .35s ease, background .35s ease, border-color .35s ease;
+  }
+  .value-card:hover{transform:translateY(-6px); background:rgba(250,246,236,0.09); border-color:rgba(250,246,236,0.24);}
+  .value-icon{
+    width:52px; height:52px; border-radius:50%; background:rgba(221,164,120,0.16);
+    display:flex; align-items:center; justify-content:center; margin-bottom:20px;
+  }
+  .value-icon svg{width:24px; height:24px; stroke:var(--gold-soft);}
+  .value-card h3{color:var(--ivory); font-size:1.15rem; margin-bottom:10px; font-weight:500;}
+  .value-card p{color:var(--sage); font-size:0.94rem; line-height:1.65; margin:0;}
+  .single-media:hover img{transform:scale(1.02);}
+  @media (max-width:900px){ .duo-media{margin-bottom:56px;} .duo-media .accent-photo{width:46%; right:-10px; bottom:-40px;} }
+  @media (max-width:480px){ .duo-media .accent-photo{border-width:4px;} }
+
+  /* ---------- FACILITIES ---------- */
+  .facilities{background:var(--forest-900); color:var(--ivory);}
+  .facilities .eyebrow{color:var(--gold-soft);}
+  .facilities .eyebrow .rule{background:var(--gold-soft);}
+  .facilities h2{color:#fff; font-style:italic; font-size:clamp(1.9rem,3.4vw,2.6rem); max-width:520px;}
+  .facilities-sub{color:rgba(255,255,255,0.68); max-width:480px; margin-top:16px; font-size:1.02rem;}
+
+  .facility-grid{margin-top:64px; display:grid; grid-template-columns:repeat(3, 1fr);}
+  @media (max-width:860px){ .facility-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:560px){ .facility-grid{grid-template-columns:1fr;} }
+
+  .facility{padding:34px 30px; border-top:1px solid rgba(255,255,255,0.14); border-left:1px solid rgba(255,255,255,0.14); transition:background .35s ease;}
+  .facility:hover{background:rgba(255,255,255,0.045);}
+  .facility-grid > .facility:nth-child(3n+1){border-left:none;}
+  @media (max-width:860px){
+    .facility-grid > .facility:nth-child(3n+1){border-left:1px solid rgba(255,255,255,0.14);}
+    .facility-grid > .facility:nth-child(2n+1){border-left:none;}
+  }
+  @media (max-width:560px){ .facility-grid > .facility{border-left:none !important;} }
+  .facility svg{width:30px; height:30px; color:var(--gold-soft); margin-bottom:18px; transition:transform .4s ease;}
+  .facility:hover svg{transform:translateY(-3px) scale(1.06);}
+  .facility h3{color:#fff; font-size:1.08rem; font-weight:500; font-family:'Work Sans', sans-serif;}
+  .facility p{color:rgba(255,255,255,0.66); margin-top:9px; font-size:0.94rem;}
+
+  /* ---------- GALLERY ---------- */
+  .gallery-head{display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;}
+  .gallery-head h2{font-style:italic; font-size:clamp(1.9rem,3.4vw,2.6rem);}
+  .mosaic{margin-top:52px; display:grid; grid-template-columns:1.6fr 1fr; grid-template-rows:auto auto; gap:14px;}
+  .mosaic .big{grid-row:span 2;}
+  .mosaic figure{margin:0; position:relative; overflow:hidden; background:var(--forest-900); border-radius:16px;}
+  .mosaic img{width:100%; height:100%; object-fit:cover; transition:transform .6s ease;}
+  .mosaic figure:hover img{transform:scale(1.05);}
+  .mosaic .big img{height:100%; min-height:420px;}
+  .mosaic .small img{height:100%; min-height:203px;}
+  .mosaic figcaption{
+    position:absolute; left:0; bottom:0; right:0; padding:16px 18px;
+    font-size:0.86rem; letter-spacing:0.03em; color:#fff;
+    background:linear-gradient(0deg, rgba(14,33,23,0.75), transparent);
+  }
+  .small-row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  @media (max-width:760px){
+    .mosaic{grid-template-columns:1fr;}
+    .mosaic .big{grid-row:auto;}
+    .mosaic .big img{min-height:280px;}
+    .mosaic .small img{min-height:150px;}
+    .small-row{grid-template-columns:1fr 1fr;}
+  }
+
+  /* ---------- GALLERY EXTRA GRID ---------- */
+  .extra-grid{
+    margin-top:14px; display:grid; grid-template-columns:repeat(4, 1fr); gap:14px;
+  }
+  @media (max-width:760px){ .extra-grid{grid-template-columns:1fr 1fr;} }
+  .extra-grid figure{
+    margin:0; position:relative; overflow:hidden; background:var(--forest-900);
+    border-radius:16px; cursor:pointer; height:220px;
+  }
+  @media (max-width:760px){ .extra-grid figure{height:180px;} }
+  .extra-grid img{width:100%; height:100%; object-fit:cover; transition:transform .6s ease;}
+  .extra-grid figure:hover img{transform:scale(1.06);}
+  .extra-grid figcaption{
+    position:absolute; left:0; bottom:0; right:0; padding:12px 14px;
+    font-size:0.8rem; letter-spacing:0.02em; color:#fff;
+    background:linear-gradient(0deg, rgba(14,33,23,0.78), transparent);
+  }
+  .mosaic figure, .mosaic figure img{cursor:pointer;}
+  .evening-grid{margin-top:14px; display:grid; grid-template-columns:repeat(3, 1fr); gap:14px;}
+  .evening-grid figure{margin:0; position:relative; overflow:hidden; background:var(--forest-900); border-radius:16px; cursor:pointer; height:320px; box-shadow:0 14px 40px rgba(31,46,34,.08); transition:transform .45s cubic-bezier(.22,.68,.36,1), box-shadow .45s ease;}
+  .evening-grid figure:hover{transform:translateY(-6px); box-shadow:0 24px 55px rgba(31,46,34,.16);}
+  .evening-grid img{width:100%; height:100%; object-fit:cover; transition:transform .6s ease;}
+  .evening-grid figure:hover img{transform:scale(1.05);}
+  .evening-grid figcaption{position:absolute; left:0; bottom:0; right:0; padding:12px 14px; font-size:0.8rem; letter-spacing:0.02em; color:#fff; background:linear-gradient(0deg, rgba(14,33,23,0.78), transparent);}
+  @media (max-width:760px){ .evening-grid{grid-template-columns:1fr 1fr;} .evening-grid figure{height:200px;} .evening-grid figure:first-child{grid-column:1 / -1; height:260px;} }
+
+  /* ---------- LIGHTBOX ---------- */
+  .lightbox{
+    display:none; position:fixed; inset:0; z-index:200;
+    background:rgba(10,18,14,0.94);
+    align-items:center; justify-content:center;
+    padding:40px; cursor:zoom-out;
+    animation:fadeIn .25s ease;
+  }
+  .lightbox.open{display:flex;}
+  .lightbox figure{margin:0; max-width:min(92vw, 1100px); max-height:88vh; text-align:center;}
+  .lightbox img{max-width:100%; max-height:80vh; margin:0 auto; border-radius:16px; box-shadow:0 30px 70px -20px rgba(0,0,0,0.6); cursor:default;}
+  .lightbox figcaption{color:rgba(255,255,255,0.82); margin-top:16px; font-family:'Fraunces', serif; font-style:italic; font-size:1.02rem;}
+  .lightbox-close{
+    position:absolute; top:22px; right:28px; background:none; border:none;
+    color:#fff; font-size:2.4rem; line-height:1; cursor:pointer; opacity:0.8; transition:opacity .2s;
+    font-family:'Work Sans', sans-serif; padding:6px 10px;
+  }
+  .lightbox-close:hover{opacity:1;}
+  @media (max-width:600px){ .lightbox{padding:20px;} .lightbox-close{top:12px; right:14px; font-size:2rem;} }
+
+  /* ---------- PACKAGES ---------- */
+  .packages{background:var(--ivory);}
+  .package-head{max-width:560px;}
+  .package-head h2{font-style:italic; font-size:clamp(1.9rem,3.4vw,2.6rem);}
+  .package-head p{color:var(--ink-soft); margin-top:16px; font-size:1.04rem;}
+  .plaques{margin-top:60px; display:grid; grid-template-columns:1fr 1fr; gap:28px;}
+  @media (max-width:720px){ .plaques{grid-template-columns:1fr;} }
+  .plaque{background:var(--forest-800); color:var(--ivory); padding:48px 42px; position:relative; overflow:hidden; border-radius:20px; transition:transform .4s cubic-bezier(.22,.68,.36,1), box-shadow .4s ease;}
+  .plaque:hover{transform:translateY(-6px); box-shadow:0 22px 40px -18px rgba(14,33,23,0.45);}
+  @media (max-width:480px){ .plaque{padding:34px 26px;} .plaque .price{font-size:2.5rem;} }
+  .plaque::before{content:""; position:absolute; top:0; left:0; right:0; height:3px; background:linear-gradient(90deg, var(--gold), transparent 70%);}
+  .plaque .kicker{font-size:0.82rem; letter-spacing:0.12em; color:var(--sage);}
+  .plaque .price{font-family:'Fraunces', serif; font-weight:500; font-style:italic; font-size:3.2rem; margin-top:14px; color:#fff; line-height:1;}
+  .plaque .price sup{font-size:1.1rem; font-style:normal; font-weight:400; margin-right:4px; opacity:0.8;}
+  .plaque .unit{color:rgba(255,255,255,0.65); margin-top:6px; font-size:0.95rem;}
+  .plaque .desc{margin-top:20px; color:rgba(255,255,255,0.78); font-size:0.98rem; max-width:340px;}
+  .package-note{margin-top:30px; font-size:0.92rem; color:var(--ink-soft); display:flex; align-items:center; gap:10px;}
+  .package-note svg{width:18px; height:18px; color:var(--gold); flex-shrink:0;}
+
+  /* ---------- QUOTE BANNER ---------- */
+  .quote-banner{background:var(--forest-700); color:#fff; text-align:center; padding:120px 0; position:relative; overflow:hidden;}
+  .quote-banner svg.leaf-bg{position:absolute; opacity:0.08; width:520px; height:520px; top:50%; left:50%; transform:translate(-50%,-50%);}
+  .quote-banner p.eyebrow-quote{letter-spacing:0.14em; font-size:0.82rem; color:var(--gold-soft); margin-bottom:22px;}
+  .quote-banner h2{color:#fff; font-style:italic; font-weight:400; font-size:clamp(2rem, 5vw, 3.6rem); position:relative; z-index:1;}
+  .quote-banner .sub{margin-top:18px; color:rgba(255,255,255,0.7); font-size:1rem; position:relative; z-index:1;}
+
+  /* ---------- LOCATION ---------- */
+  .location{display:grid; grid-template-columns:0.85fr 1.15fr; gap:0; align-items:stretch;}
+  @media (max-width:900px){ .location{grid-template-columns:1fr;} }
+  .location-text{padding:104px 60px 104px 0;}
+  @media (max-width:900px){ .location-text{padding:72px 22px;} }
+  @media (min-width:901px){ .location-text{padding-left:32px;} }
+  .location-text h2{font-style:italic; font-size:clamp(1.9rem,3.4vw,2.6rem);}
+  .location-text p{color:var(--ink-soft); margin-top:18px; max-width:400px;}
+  .address-block{margin-top:32px; padding-top:28px; border-top:1px solid var(--line); max-width:360px;}
+  .address-block .label{font-size:0.8rem; letter-spacing:0.1em; color:var(--gold); margin-bottom:8px;}
+  .address-block .addr{font-family:'Fraunces', serif; font-size:1.15rem; color:var(--forest-900); line-height:1.5;}
+  .map-wrap{min-height:360px; background:var(--ivory-deep); position:relative;}
+  .map-wrap iframe{width:100%; height:100%; min-height:360px; border:0; filter:grayscale(0.15) sepia(0.08);}
+
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--forest-900); color:var(--ivory);}
+  .contact-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:70px; align-items:center;}
+  @media (max-width:900px){ .contact-grid{grid-template-columns:1fr; gap:44px;} }
+  .contact h2{color:#fff; font-style:italic; font-size:clamp(2rem,4vw,3rem); max-width:480px;}
+  .contact p{color:rgba(255,255,255,0.68); margin-top:18px; max-width:420px; font-size:1.02rem;}
+  .contact-cta{margin-top:36px; display:flex; gap:16px; flex-wrap:wrap;}
+  .contact-card{background:var(--forest-800); padding:38px; border-left:3px solid var(--gold); border-radius:18px;}
+  @media (max-width:480px){ .contact-card{padding:26px 22px;} }
+  .contact-row{display:flex; align-items:center; gap:16px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,0.12); transition:padding-left .3s ease;}
+  .contact-row:hover{padding-left:6px;}
+  .contact-row:last-child{border-bottom:none;}
+  .contact-row svg{width:22px; height:22px; color:var(--gold-soft); flex-shrink:0;}
+  .contact-row .label{font-size:0.78rem; letter-spacing:0.08em; color:rgba(255,255,255,0.55);}
+  .contact-row .value{font-size:1.02rem; margin-top:2px; color:#fff;}
+  .contact-row a.value:hover{color:var(--gold-soft);}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--forest-900); color:rgba(255,255,255,0.6); padding:44px 0 30px; border-top:1px solid rgba(255,255,255,0.1);}
+  .footer-inner{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:18px; font-size:0.85rem;}
+  .footer-brand{display:flex; align-items:center; gap:10px; color:#fff; font-family:'Fraunces', serif; font-style:italic; font-size:1.05rem;}
+  .footer-brand svg{width:22px; height:22px;}
+  .footer-tag{color:var(--gold-soft); font-family:'Fraunces', serif; font-style:italic;}
+
+  ::selection{background:var(--gold); color:#fff;}
+
+  /* ---------- PREMIUM MOTION LAYER ---------- */
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+  .page-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:1001;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--gold),var(--gold-soft),var(--sage));box-shadow:0 0 18px rgba(193,122,76,.45)}
+  .hero-media img{filter:saturate(1.05) contrast(1.01) brightness(.96);will-change:transform}
+  .hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 72% 18%,rgba(255,238,194,.14),transparent 30%),linear-gradient(90deg,rgba(10,25,17,.10),transparent 58%);pointer-events:none}
+  .hero-content{max-width:1180px;margin:0 auto;padding-left:32px;padding-right:32px}
+  .hero h1{text-shadow:0 2px 5px rgba(0,0,0,.48), 0 10px 26px rgba(0,0,0,.28)}
+  .hero-sub{text-shadow:0 2px 9px rgba(0,0,0,.45)}
+  .hero-tags span{transition:color .25s ease,transform .25s ease}.hero-tags span:hover{color:#fff;transform:translateY(-2px)}
+  .hero-actions .btn{box-shadow:0 14px 34px rgba(0,0,0,.16)}
+  .hero-actions .btn-primary{box-shadow:0 14px 34px rgba(193,122,76,.28)}
+  .hero-booking{position:absolute;z-index:4;right:32px;bottom:34px;display:flex;align-items:center;gap:14px;padding:10px 12px 10px 18px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(17,35,25,.48);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff;box-shadow:0 20px 50px rgba(0,0,0,.2);animation:floatCard 4s ease-in-out infinite}
+  .hero-booking .mini{font-size:.72rem;letter-spacing:.12em;color:rgba(255,255,255,.68)}
+  .hero-booking strong{display:block;font-size:.9rem;font-weight:500;margin-top:1px}
+  .hero-booking .mini-dot{width:8px;height:8px;border-radius:50%;background:#8fd18b;box-shadow:0 0 0 5px rgba(143,209,139,.12),0 0 18px rgba(143,209,139,.55)}
+  .hero-booking a{font-size:.8rem;font-weight:600;padding:10px 15px;border-radius:999px;background:#fff;color:var(--forest-900);transition:transform .25s ease,background .25s ease}
+  .hero-booking a:hover{transform:translateY(-2px);background:var(--ivory)}
+  @keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .section-kicker{display:inline-flex;align-items:center;gap:10px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.38);font-size:.72rem;letter-spacing:.12em;color:var(--forest-700)}
+  .split-media,.duo-media,.single-media,.mosaic figure,.extra-grid figure{isolation:isolate}
+  .split-media::after,.duo-media::after,.single-media::after{content:"";position:absolute;inset:0;border-radius:16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);pointer-events:none}
+  .split-media img,.duo-media img,.single-media img,.mosaic img,.extra-grid img{will-change:transform;backface-visibility:hidden}
+  .value-card,.facility,.plaque{will-change:transform}
+  .value-card{position:relative;overflow:hidden}.value-card::after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;right:-45px;top:-45px;background:rgba(221,164,120,.08);transition:transform .5s ease}.value-card:hover::after{transform:scale(2.2)}
+  .facility{position:relative}.facility::after{content:"";position:absolute;left:30px;bottom:0;width:0;height:2px;background:var(--gold-soft);transition:width .4s ease}.facility:hover::after{width:42px}
+  .mosaic figure,.extra-grid figure{box-shadow:0 14px 40px rgba(31,46,34,.08);transition:transform .45s cubic-bezier(.22,.68,.36,1),box-shadow .45s ease}.mosaic figure:hover,.extra-grid figure:hover{transform:translateY(-6px);box-shadow:0 24px 55px rgba(31,46,34,.16)}
+  .plaque{transition:transform .45s cubic-bezier(.22,.68,.36,1),box-shadow .45s ease}.plaque:hover{transform:translateY(-8px) scale(1.01);box-shadow:0 28px 55px -20px rgba(14,33,23,.5)}
+  .contact-card{box-shadow:0 24px 70px rgba(0,0,0,.16)}
+  .contact-cta .btn-primary{animation:softPulse 3s ease-in-out infinite}@keyframes softPulse{0%,100%{box-shadow:0 0 0 0 rgba(193,122,76,.25)}50%{box-shadow:0 0 0 9px rgba(193,122,76,0)}}
+  .reveal{transition-duration:.95s}
+  .reveal.in-view{transition-timing-function:cubic-bezier(.16,1,.3,1)}
+  .parallax-wrap{overflow:hidden}
+  @media (max-width:900px){.hero-booking{display:none}.hero-content{padding-left:22px;padding-right:22px}}
+  @media (max-width:600px){.hero-content{padding-bottom:70px}.hero-media img{object-position:center 44%}}
+  @media (max-width:900px){body::before{display:none}}
+  @media (max-width:600px){.hero-tags{gap:8px}.hero-tags span,.hero-tags span:not(:last-child){padding:5px 12px;border:1px solid rgba(255,255,255,.4);border-radius:999px;background:rgba(10,25,17,.28)}}
+  @media (prefers-reduced-motion:reduce){.hero-booking,.contact-cta .btn-primary{animation:none}.mosaic figure,.extra-grid figure{transition:none}}
+
+</style>
+<noscript><style>.reveal,.hero-eyebrow,.hero h1,.hero-sub,.hero-tags,.hero-actions,.scroll-cue{opacity:1 !important;transform:none !important;animation:none !important;}</style></noscript>
+</head>
+<body>
+<div class="page-progress" id="pageProgress"></div>
+
+<!-- NAV -->
+<nav class="nav" id="siteNav">
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <a href="#top" class="brand" aria-label="Honey Green Acres home">
+    <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="32" cy="32" r="29" fill="rgba(255,255,255,.94)" stroke="var(--gold-soft)" stroke-width="1.5"/>
+      <circle cx="32" cy="32" r="24" stroke="var(--forest-800)" stroke-width="1" opacity=".22"/>
+      <path d="M19 38C24 28 30 23 38 20C38 28 34 38 25 43C22 44 20 42 19 38Z" fill="var(--sage)"/>
+      <path d="M25 43C29 34 33 27 38 20" stroke="var(--forest-800)" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M29 34C26 31 23 30 20 30" stroke="var(--forest-800)" stroke-width="1.1" stroke-linecap="round" opacity=".65"/>
+      <path d="M40 39C36 39 34 36 34 33C34 30 36 28 40 26C44 28 46 31 46 34C46 37 44 39 40 39Z" fill="var(--gold-soft)"/>
+      <path d="M40 29V37M36.8 32H43.2M37.4 35H42.6" stroke="var(--forest-900)" stroke-width="1" stroke-linecap="round" opacity=".55"/>
+      <path d="M17 22C19 19 22 17 25 16" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-lockup"><span class="brand-name">Honey Green Acres</span><small>CHIKMAGALUR</small></span>
+  </a>
+  <label for="menu-toggle" class="menu-icon" aria-label="Open menu"><span></span><span></span><span></span></label>
+  <label for="menu-toggle" class="nav-backdrop"></label>
+  <div class="nav-links">
+    <a href="#welcome">The Homestay</a>
+    <a href="#cottages">Cottages</a>
+    <a href="#dine">Dine</a>
+    <a href="#packages">Rates</a>
+    <a href="#location">Location</a>
+    <a href="https://wa.me/916362235808" class="nav-cta">WhatsApp Us</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-media">
+    <img
+      src="images/hero.jpg"
+      srcset="images/hero-xs.jpg 800w, images/hero-sm.jpg 1100w, images/hero.jpg 1672w"
+      sizes="100vw"
+      alt="Golden hour view of the main house and spiral stone courtyard at Honey Green Acres, framed by tall trees"
+      fetchpriority="high">
+  </div>
+  <div class="container hero-content">
+    <div class="hero-eyebrow"><span class="rule"></span> HOMESTAY IN CHIKMAGALUR</div>
+    <h1>Honey Green<br>Acres</h1>
+    <p class="hero-sub">A peaceful homestay to unwind in — tucked deep inside the coffee estates of Chikmagalur.</p>
+    <div class="hero-tags"><span>Kids Pool</span><span>Games</span><span>Cycling Inside the Property</span><span>Bonfire</span><span>Music</span></div>
+    <div class="hero-actions">
+      <a href="https://wa.me/916362235808?text=Hi!%20I'd%20like%20to%20check%20availability%20at%20Honey%20Green%20Acres." class="btn btn-primary">Book on WhatsApp</a>
+      <a href="#packages" class="btn btn-ghost">See rates</a>
+    </div>
+  </div>
+  <div class="hero-booking" aria-label="Quick booking contact">
+    <span class="mini-dot"></span>
+    <div><span class="mini">QUICK BOOKING</span><strong>WhatsApp us for availability</strong></div>
+    <a href="https://wa.me/916362235808?text=Hi!%20I'd%20like%20to%20check%20availability%20at%20Honey%20Green%20Acres.">Chat</a>
+  </div>
+  <div class="scroll-cue">SCROLL
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 4V20M12 20L6 14M12 20L18 14"/></svg>
+  </div>
+</header>
+
+<!-- WELCOME -->
+<section id="welcome">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow"><span class="rule"></span>THE HOMESTAY</div>
+      <div class="section-kicker">COFFEE ESTATE · CHIKMAGALUR</div>
+      <h2 style="margin-top:16px;">A quiet corner of coffee country</h2>
+      <p>Honey Green Acres sits in Kumaragiri, Halasabalu, Mallenahalli, right inside a coffee and eucalyptus estate a short drive from Chikmagalur town. Cottages and dormitories are spread through the property, with pathways connecting the rooms, garden spaces and common areas.</p>
+      <p>By the main house, a kids' pool with a stone waterfall feature and a garden swing catch the evening light — the kind of spot you end up returning to more than once a day.</p>
+      <p class="pull">"Good stays, brighter days."</p>
+    </div>
+    <div class="split-media reveal reveal-delay-1" onclick="openLightbox('images/welcome-pool.jpg','Kids\' swimming pool with stone waterfall feature and garden swing at Honey Green Acres')" style="cursor:zoom-in;">
+      <img src="images/welcome-pool.jpg" srcset="images/welcome-pool-sm.jpg 700w, images/welcome-pool.jpg 1150w" sizes="(max-width:900px) 100vw, 45vw" alt="Kids' swimming pool with stone waterfall feature and garden swing at Honey Green Acres" loading="lazy">
+      <div class="tag">Relax. Recharge. Reconnect.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY STAY: eco / calm value props -->
+<section class="values">
+  <svg class="leaf-bg" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="0.6"><path d="M100 10C140 40 170 80 170 120C170 160 140 190 100 190C60 190 30 160 30 120C30 80 60 40 100 10Z"/><path d="M100 10V190"/></svg>
+  <div class="container">
+    <div class="values-head reveal">
+      <div class="eyebrow" style="justify-content:center;"><span class="rule"></span>WHY STAY HERE<span class="rule"></span></div>
+      <h2>A slower kind of stay</h2>
+      <p>Nothing here is trying to impress you into staying. It just quietly makes you want to.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 4C11 4 4 11 4 20C13 20 20 13 20 4Z"/><path d="M9 20C9 15 12 10 18 7"/></svg></div>
+        <h3>Living, working land</h3>
+        <p>Every cottage sits inside an actual coffee and eucalyptus estate — not a garden made to look like one. The birdsong, the shade, the smell after rain are all just part of the land doing its own thing.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-1">
+        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 7V12L15.5 14"/></svg></div>
+        <h3>Quiet by design</h3>
+        <p>No crowds, no traffic, no schedule to keep. Days move at whatever pace you bring with you — from a slow book on the porch to a walk through the estate before breakfast.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-2">
+        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 11C5 8 8 5 12 5C16 5 19 8 19 11"/><path d="M4 11H20L19 19C19 20 18 21 17 21H7C6 21 5 20 5 19L4 11Z"/></svg></div>
+        <h3>Home-cooked, not packaged</h3>
+        <p>Meals come out of a real kitchen, not a buffet line — simple, home-style food served in the dining hall.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-3">
+        <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3C12 3 6 9.5 6 14C6 17.3 8.7 20 12 20C15.3 20 18 17.3 18 14C18 9.5 12 3 12 3Z"/></svg></div>
+        <h3>Made for groups</h3>
+        <p>With cottages, dormitories and open spaces to gather, the property works just as well for families and friends travelling together as it does for smaller stays.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COTTAGES -->
+<section id="cottages" style="background:var(--ivory-deep);">
+  <div class="container split reverse">
+    <div class="duo-media reveal" style="cursor:zoom-in;">
+      <img class="main-photo" style="aspect-ratio:3/4;" src="images/cottage-feature.jpg" srcset="images/cottage-feature-sm.jpg 700w, images/cottage-feature.jpg 1150w" sizes="(max-width:900px) 100vw, 45vw" alt="Cottage with blue tiled roof and private porch, surrounded by coffee plants" loading="lazy" onclick="openLightbox('images/cottage-feature.jpg','Cottage with blue tiled roof and private porch, surrounded by coffee plants')">
+      <img class="accent-photo" style="aspect-ratio:3/4;" src="images/cottage-forest.jpg" srcset="images/cottage-forest-sm.jpg 700w, images/cottage-forest.jpg 1150w" sizes="(max-width:900px) 46vw, 20vw" alt="A cottage tucked among tall trees in the coffee estate" loading="lazy" onclick="openLightbox('images/cottage-forest.jpg','A cottage tucked among tall trees in the coffee estate')">
+    </div>
+    <div class="reveal reveal-delay-1">
+      <div class="eyebrow"><span class="rule"></span>WHERE YOU STAY</div>
+      <h2>Cottages, tucked into the estate</h2>
+      <p>The cottages sit among coffee bushes and tall silver oak, with their own little spaces to sit out and enjoy the surroundings. Alongside the cottages, dormitories give larger families and groups another comfortable option.</p>
+      <p>Everything is kept simple and comfortable — whether you're staying in a cottage or sharing a dormitory — because the real draw is what's just outside your door.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DINE & GATHER -->
+<section id="dine">
+  <div class="container split">
+    <div class="reveal">
+      <div class="eyebrow"><span class="rule"></span>FOOD &amp; GATHERING</div>
+      <h2>A table for the whole group</h2>
+      <p>Meals are served in a bright, glass-walled dining hall with a vaulted tiled roof — home-cooked, not buffet-style, and easy to scale up for a big group. When the weather's right, the outdoor gazebo takes over for a slower, open-air meal or an evening of just sitting around and talking.</p>
+      <p>Bonfires happen after dark, and there's a speaker on hand whenever someone wants to play music.</p>
+    </div>
+    <div class="single-media reveal reveal-delay-1">
+      <img style="aspect-ratio:4/3;" src="images/dining-hall.jpg" srcset="images/dining-hall-sm.jpg 700w, images/dining-hall.jpg 1200w" sizes="(max-width:900px) 100vw, 45vw" alt="Bright glass-walled dining hall with wooden tables at Honey Green Acres" loading="lazy" onclick="openLightbox('images/dining-hall.jpg','Bright glass-walled dining hall with wooden tables at Honey Green Acres')">
+    </div>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities" class="facilities">
+  <div class="container">
+    <div class="eyebrow reveal"><span class="rule"></span>WHAT'S INCLUDED</div>
+    <h2 class="reveal reveal-delay-1">Everything a good stay needs</h2>
+    <p class="facilities-sub reveal reveal-delay-2">Simple comforts, done properly — the things that make a stay feel like more than just a room.</p>
+    <div class="facility-grid reveal reveal-delay-2">
+      <div class="facility">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 20C10 20 14 16 14 8C14 6 13 4 11 4C6 4 4 9 4 13C4 16 5 18 7 19"/><path d="M14 8C18 8 20 11 20 15C20 18 18 20 15 20"/></svg>
+        <h3>Nature Surrounded</h3>
+        <p>Wake up inside a working coffee and eucalyptus estate in Halasabalu.</p>
+      </div>
+      <div class="facility">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 18V8C3 6.9 3.9 6 5 6H12C13.1 6 14 6.9 14 8V12"/><path d="M3 12H19C20.1 12 21 12.9 21 14V18"/><path d="M3 18H21"/><circle cx="7.5" cy="9.5" r="1.3"/></svg>
+        <h3>Comfy Stays</h3>
+        <p>Clean, comfortable cottages and dormitories, kept simple.</p>
+      </div>
+      <div class="facility">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12C4 12 5 8 9 8C13 8 12 12 16 12" stroke-linecap="round"/><path d="M3 13H21C21 17 17.5 20 12 20C6.5 20 3 17 3 13Z"/></svg>
+        <h3>Homely Food</h3>
+        <p>Authentic, home-cooked meals in the dining hall or gazebo.</p>
+      </div>
+      <div class="facility">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2 20C2 16 4.5 14 8 14C11.5 14 14 16 14 20"/><path d="M14 20C14 17 16 15 19 15C21 15 22 16.5 22 19"/></svg>
+        <h3>Group Friendly</h3>
+        <p>Room enough for families, couples and larger friend groups.</p>
+      </div>
+      <div class="facility">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21C8 21 6 18.5 6 15.5C6 12.5 8.5 11 8.5 8C8.5 6.5 8 5.5 8 5.5C11 5.5 13 8 13 11C13 8.5 15 7 15 7C16.5 8.5 18 11 18 14.5C18 18.5 16 21 12 21Z"/></svg>
+        <h3>Bonfire</h3>
+        <p>Gather round in the evening and let the stories run long.</p>
+      </div>
+      <div class="facility">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="20" rx="2"/><circle cx="12" cy="7" r="2"/><circle cx="12" cy="15" r="3.2"/></svg>
+        <h3>Music Ready</h3>
+        <p>A speaker's on hand whenever you want to play your own.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="container">
+    <div class="gallery-head reveal">
+      <div>
+        <div class="eyebrow"><span class="rule"></span>A LOOK AROUND</div>
+        <h2>Around the estate</h2>
+      </div>
+    </div>
+    <div class="mosaic reveal reveal-delay-1">
+      <figure class="big" onclick="openLightbox('images/aerial-bicycles.jpg','Aerial view of the kids\' pool, cottages and stone courtyard, with bicycles ready for guests')">
+        <img src="images/aerial-bicycles.jpg" srcset="images/aerial-bicycles-sm.jpg 700w, images/aerial-bicycles.jpg 1200w" sizes="(max-width:760px) 100vw, 60vw" alt="Aerial view of the kids' pool, cottages and stone courtyard, with bicycles ready for guests" loading="lazy">
+        <figcaption>The kids' pool &amp; courtyard, from above</figcaption>
+      </figure>
+      <div class="small-row" style="display:contents;">
+        <figure class="small" onclick="openLightbox('images/garden-path.jpg','Stone garden path leading past a cottage and swing')">
+          <img src="images/garden-path.jpg" srcset="images/garden-path-sm.jpg 520w, images/garden-path.jpg 900w" sizes="(max-width:760px) 50vw, 30vw" alt="Stone garden path leading past a cottage and swing" loading="lazy">
+          <figcaption>Through the garden</figcaption>
+        </figure>
+        <figure class="small" onclick="openLightbox('images/balcony-view.jpg','View over the garden and cottage rooftops from a balcony')">
+          <img src="images/balcony-view.jpg" srcset="images/balcony-view-sm.jpg 520w, images/balcony-view.jpg 900w" sizes="(max-width:760px) 50vw, 30vw" alt="View over the garden and cottage rooftops from a balcony" loading="lazy">
+          <figcaption>The view from upstairs</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="extra-grid reveal reveal-delay-2">
+      <figure onclick="openLightbox('images/extra-aerial.jpg','Aerial view of the property with kids\' pool, cottages and open fields beyond')">
+        <img src="images/extra-aerial-sm.jpg" srcset="images/extra-aerial-sm.jpg 500w, images/extra-aerial.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="Aerial view of the property with kids' pool, cottages and open fields beyond" loading="lazy">
+        <figcaption>The grounds, wide open</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/extra-exterior.jpg','Exterior of the two-storey main building, framed by climbing greenery')">
+        <img src="images/extra-exterior-sm.jpg" srcset="images/extra-exterior-sm.jpg 500w, images/extra-exterior.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="Exterior of the two-storey main building, framed by climbing greenery" loading="lazy">
+        <figcaption>The main house</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/extra-detail.jpg','Close-up of a blue tiled roofline against tall silver oak trees')">
+        <img src="images/extra-detail-sm.jpg" srcset="images/extra-detail-sm.jpg 500w, images/extra-detail.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="Close-up of a blue tiled roofline against tall silver oak trees" loading="lazy">
+        <figcaption>Rooflines &amp; tall trees</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/extra-dining2.jpg','Another view of the dining hall with its vaulted tiled ceiling')">
+        <img src="images/extra-dining2-sm.jpg" srcset="images/extra-dining2-sm.jpg 500w, images/extra-dining2.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="Another view of the dining hall with its vaulted tiled ceiling" loading="lazy">
+        <figcaption>Inside the dining hall</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/cottage-room-twin.jpg','Twin beds inside a cottage, under a tiled vaulted ceiling')">
+        <img src="images/cottage-room-twin-sm.jpg" srcset="images/cottage-room-twin-sm.jpg 500w, images/cottage-room-twin.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="Twin beds inside a cottage, under a tiled vaulted ceiling" loading="lazy">
+        <figcaption>Twin beds, tiled roof</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/cottage-room-double.jpg','A quiet double bedroom with a striped rug')">
+        <img src="images/cottage-room-double-sm.jpg" srcset="images/cottage-room-double-sm.jpg 500w, images/cottage-room-double.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="A quiet double bedroom with a striped rug" loading="lazy">
+        <figcaption>A quiet room to sleep in</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/cottage-room-view.jpg','Bedroom with a garden view through the window')">
+        <img src="images/cottage-room-view-sm.jpg" srcset="images/cottage-room-view-sm.jpg 500w, images/cottage-room-view.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="Bedroom with a garden view through the window" loading="lazy">
+        <figcaption>Another room, another view</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/lookout-tower.jpg','The multi-level lookout tower rising above the garden')">
+        <img src="images/lookout-tower-sm.jpg" srcset="images/lookout-tower-sm.jpg 500w, images/lookout-tower.jpg 950w" sizes="(max-width:760px) 50vw, 25vw" alt="The multi-level lookout tower rising above the garden" loading="lazy">
+        <figcaption>The lookout tower</figcaption>
+      </figure>
+    </div>
+
+    <div class="evening-grid reveal reveal-delay-2">
+      <figure onclick="openLightbox('images/evening-walkway.jpg','The tiled walkway beside the main building, glowing after dark')">
+        <img src="images/evening-walkway-sm.jpg" srcset="images/evening-walkway-sm.jpg 700w, images/evening-walkway.jpg 1150w" sizes="(max-width:760px) 100vw, 33vw" alt="The tiled walkway beside the main building, glowing after dark" loading="lazy">
+        <figcaption>The walkway, after dark</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/evening-building.jpg','The main building and courtyard lit up at night')">
+        <img src="images/evening-building-sm.jpg" alt="The main building and courtyard lit up at night" loading="lazy">
+        <figcaption>The courtyard at night</figcaption>
+      </figure>
+      <figure onclick="openLightbox('images/evening-garden.jpg','Palms and a garden lamp beside the stone steps in the evening')">
+        <img src="images/evening-garden-sm.jpg" alt="Palms and a garden lamp beside the stone steps in the evening" loading="lazy">
+        <figcaption>The garden, lit up</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+  <figure>
+    <img id="lightbox-img" alt="">
+    <figcaption id="lightbox-caption"></figcaption>
+  </figure>
+</div>
+
+<!-- QUOTE BANNER -->
+<section class="quote-banner">
+  <svg class="leaf-bg" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width="0.6"><path d="M100 10C140 40 170 80 170 120C170 160 140 190 100 190C60 190 30 160 30 120C30 80 60 40 100 10Z"/><path d="M100 10V190"/></svg>
+  <div class="container reveal">
+    <p class="eyebrow-quote">THE WHOLE IDEA</p>
+    <h2>Relax. Recharge. Reconnect.</h2>
+    <p class="sub">That's all a stay here needs to do.</p>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section id="packages" class="packages">
+  <div class="container">
+    <div class="package-head reveal">
+      <div class="eyebrow"><span class="rule"></span>RATES</div>
+      <h2>Simple pricing, no surprises</h2>
+      <p>Two ways to stay — a private night for two, or a place for the whole group to spread out.</p>
+    </div>
+    <div class="plaques reveal reveal-delay-1">
+      <div class="plaque">
+        <div class="kicker">Couple Package</div>
+        <div class="price"><sup>₹</sup>5,000</div>
+        <div class="unit">per couple, per night</div>
+        <p class="desc">A quiet night for two, with the garden and cottage to yourselves at dusk.</p>
+      </div>
+      <div class="plaque">
+        <div class="kicker">Group Stay</div>
+        <div class="price"><sup>₹</sup>2,000</div>
+        <div class="unit">per head</div>
+        <p class="desc">Ideal for friend groups, families and reunions — room enough for everyone to gather.</p>
+      </div>
+    </div>
+    <div class="package-note reveal reveal-delay-2">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 8V13L15 15"/></svg>
+      Message us on WhatsApp or call for current availability and exact dates.
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" style="padding:0;">
+  <div class="location">
+    <div class="location-text reveal">
+      <div class="eyebrow"><span class="rule"></span>FIND US</div>
+      <h2>Set among the coffee estates</h2>
+      <p>Easy enough to reach, and far enough from the rest of the week to actually leave it behind.</p>
+      <div class="address-block">
+        <div class="label">ADDRESS</div>
+        <div class="addr">Honey Green Acres Homestay<br>Kumaragiri, Halasabalu, Mallenahalli<br>Chikmagalur, Karnataka - 577131</div>
+      </div>
+    </div>
+    <div class="map-wrap reveal reveal-delay-1">
+      <iframe src="https://www.google.com/maps?q=Honey+Green+Acres+Homestay,+Kumaragiri,+Halasabalu,+Mallenahalli,+Chikmagalur,+Karnataka+577131&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Honey Green Acres Homestay"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="book">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <div class="eyebrow"><span class="rule"></span>BOOK YOUR STAY</div>
+      <h2>Book Your Stay Today</h2>
+      <p>Tell us your dates and how many of you are coming — we'll take it from there.</p>
+      <div class="contact-cta">
+        <a href="https://wa.me/916362235808?text=Hi!%20I'd%20like%20to%20check%20availability%20at%20Honey%20Green%20Acres." class="btn btn-primary">Chat on WhatsApp</a>
+        <a href="tel:+918861746548" class="btn btn-ghost">Call Us</a>
+      </div>
+    </div>
+    <div class="contact-card reveal reveal-delay-1">
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 17.5C20.5 18.9 19.1 20 17.9 20C10.2 20 4 13.8 4 6.1C4 4.9 5.1 3.5 6.5 3.5C6.9 3.5 7.2 3.7 7.4 4L9 7.3C9.2 7.7 9.1 8.2 8.8 8.5L7.4 9.9C8.3 12 10 13.7 12.1 14.6L13.5 13.2C13.8 12.9 14.3 12.8 14.7 13L18 14.6C18.3 14.8 18.5 15.1 18.5 15.5V17.5Z"/></svg>
+        <div><div class="label">WHATSAPP / CALL</div><a class="value" href="https://wa.me/918861746548">+91 88617 46548</a></div>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 17.5C20.5 18.9 19.1 20 17.9 20C10.2 20 4 13.8 4 6.1C4 4.9 5.1 3.5 6.5 3.5C6.9 3.5 7.2 3.7 7.4 4L9 7.3C9.2 7.7 9.1 8.2 8.8 8.5L7.4 9.9C8.3 12 10 13.7 12.1 14.6L13.5 13.2C13.8 12.9 14.3 12.8 14.7 13L18 14.6C18.3 14.8 18.5 15.1 18.5 15.5V17.5Z"/></svg>
+        <div><div class="label">WHATSAPP / CALL</div><a class="value" href="https://wa.me/919480490392">+91 94804 90392</a></div>
+      </div>
+      <div class="contact-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21C12 21 5 14.5 5 9.5C5 5.9 8.1 3 12 3C15.9 3 19 5.9 19 9.5C19 14.5 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <div><div class="label">ADDRESS</div><span class="value">Kumaragiri, Halasabalu, Mallenahalli, Chikmagalur, Karnataka - 577131</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M24 8C31 12 36 19 33 27C30 35 22 39 16 34C11 30 10 21 15 15C18 11 21 9 24 8Z" fill="var(--gold-soft)"/>
+        <path d="M24 8C24 17 23 27 18 35" stroke="var(--forest-900)" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="31" cy="14" r="2.6" fill="var(--sage)"/>
+      </svg>
+      Honey Green Acres Homestay
+    </div>
+    <div class="footer-tag">Slow mornings, quiet nights, coffee in the air.</div>
+    <div>© 2026 Honey Green Acres Homestay, Chikmagalur</div>
+  </div>
+</footer>
+
+<script>
+
+  // Premium motion: reading progress, gentle image parallax and smart reveal staggering.
+  (function(){
+    var progress=document.getElementById('pageProgress');
+    var updateProgress=function(){
+      if(!progress)return;
+      var max=document.documentElement.scrollHeight-window.innerHeight;
+      progress.style.transform='scaleX('+(max>0?window.scrollY/max:0)+')';
+    };
+    window.addEventListener('scroll',updateProgress,{passive:true}); updateProgress();
+
+    var media=document.querySelectorAll('.split-media img,.duo-media .main-photo,.single-media img');
+    var ticking=false;
+    var parallaxOn=function(){return window.innerWidth>900 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;};
+    var parallax=function(){
+      if(ticking)return; ticking=true;
+      requestAnimationFrame(function(){
+        if(!parallaxOn()){media.forEach(function(img){img.style.transform='';}); ticking=false; return;}
+        var vh=window.innerHeight;
+        media.forEach(function(img){
+          var r=img.getBoundingClientRect();
+          if(r.bottom>0&&r.top<vh){
+            var offset=(r.top-vh*.5)*-0.035;
+            img.style.transform='translate3d(0,'+offset.toFixed(1)+'px,0)';
+          }
+        });
+        ticking=false;
+      });
+    };
+    window.addEventListener('scroll',parallax,{passive:true}); parallax();
+
+    document.querySelectorAll('.values-grid .value-card,.facility-grid .facility,.extra-grid figure').forEach(function(el,i){
+      el.style.transitionDelay=(Math.min(i%4,3)*.06)+'s';
+    });
+  })();
+
+  (function(){
+    var nav = document.getElementById('siteNav');
+    if (nav) {
+      var onScroll = function(){
+        if (window.scrollY > 40) nav.classList.add('solid');
+        else nav.classList.remove('solid');
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    }
+
+    var toggle = document.getElementById('menu-toggle');
+    if (toggle) {
+      toggle.addEventListener('change', function(){
+        document.body.style.overflow = toggle.checked ? 'hidden' : '';
+      });
+    }
+    document.querySelectorAll('.nav-links a').forEach(function(a){
+      a.addEventListener('click', function(){ if (toggle) { toggle.checked = false; document.body.style.overflow = ''; } });
+    });
+
+    window.openLightbox = function(src, caption){
+      var lb = document.getElementById('lightbox');
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-img').alt = caption || '';
+      document.getElementById('lightbox-caption').textContent = caption || '';
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+    window.closeLightbox = function(){
+      var lb = document.getElementById('lightbox');
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    };
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape') window.closeLightbox();
+    });
+
+    var revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && revealEls.length) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+      revealEls.forEach(function(el){ io.observe(el); });
+    } else {
+      revealEls.forEach(function(el){ el.classList.add('in-view'); });
+    }
+  })();
+</script>
+
+</body>
+</html>
