@@ -7,11 +7,11 @@
 <meta name="description" content="Honey Green Acres Homestay in Kumaragiri, Halasabalu, Mallenahalli, Chikmagalur — cottages and dormitories in a coffee estate, a kids' pool, a dining hall, and evenings that light up the whole garden.">
 <meta name="theme-color" content="#1F2E22">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231F2E22'/%3E%3Cpath d='M19 38C24 28 30 23 38 20C38 28 34 38 25 43C22 44 20 42 19 38Z' fill='%23AEC7A2'/%3E%3Ccircle cx='41' cy='34' r='6' fill='%23DDA478'/%3E%3C/svg%3E">
-<!-- Link preview (WhatsApp / Facebook). After deploying, replace __SITE_URL__ below with the live address, e.g. https://honeygreenacres.netlify.app -->
+<!-- Link preview (WhatsApp / Facebook). If you move to a custom domain, replace https://kiransamantha.github.io/Homestay below -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Honey Green Acres Homestay — Chikmagalur">
 <meta property="og:description" content="Cottages and dormitories inside a coffee estate in Chikmagalur — kids' pool, dining hall, bonfire evenings.">
-<meta property="og:image" content="__SITE_URL__/images/og-image.jpg">
+<meta property="og:image" content="https://kiransamantha.github.io/Homestay/images/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -549,21 +549,28 @@
   .hero-booking{right:56px;}
   @media (max-width:900px){ .hero-content{padding-left:28px; padding-right:28px;} .nav{padding-left:28px; padding-right:28px;} .hero-media::after{background:linear-gradient(180deg, rgba(8,16,11,.5) 0%, rgba(8,16,11,0) 20%),linear-gradient(180deg, rgba(8,16,11,0) 35%, rgba(8,16,11,.78) 100%);} }
   @media (min-width:1500px){ .container{max-width:1280px;} }
-  /* ---- phone hero polish ---- */
-  @media (max-width:600px){
-    .hero{min-height:600px; align-items:flex-end;}
-    .hero-media img{object-position:56% center;}
+  /* ---- tablet + phone hero: the photo sits in its own frame so it stays sharp (no giant zoom) ---- */
+  @media (max-width:900px){
+    .hero{height:auto; min-height:0; display:block; background:var(--forest-900);}
+    .hero::before{display:none;}
+    .hero-media{position:relative; inset:auto; height:clamp(380px, 48svh, 560px);}
+    .hero-media img{object-position:56% 50%; animation:none; transform:none;}
     .hero-media::after{
       background:
         linear-gradient(180deg, rgba(8,16,11,.55) 0%, rgba(8,16,11,0) 22%),
-        linear-gradient(180deg, rgba(8,16,11,0) 38%, rgba(8,16,11,.62) 66%, rgba(8,16,11,.9) 100%);
+        linear-gradient(180deg, rgba(31,46,34,0) 50%, rgba(31,46,34,.9) 86%, #1F2E22 100%);
     }
-    .hero-content{padding-bottom:30px; padding-left:22px; padding-right:22px;}
+    .hero-content{margin-top:-78px; padding:0 28px 48px; position:relative; z-index:2;}
+    .hero-booking,.scroll-cue{display:none;}
+  }
+  @media (max-width:600px){
+    .hero-media{height:clamp(340px, 50svh, 440px);}
+    .hero-content{padding:0 22px 40px;}
     .hero-eyebrow{font-size:.72rem; letter-spacing:.16em; margin-bottom:12px;}
     .hero h1{font-size:clamp(2.5rem, 12.5vw, 3.3rem); line-height:1;}
     .hero-sub{font-size:1rem; line-height:1.5; margin-top:12px; max-width:none;}
     .hero-tags{margin-top:18px; gap:7px;}
-    .hero-tags span,.hero-tags span:not(:last-child){font-size:.72rem; letter-spacing:.04em; padding:4px 11px;}
+    .hero-tags span,.hero-tags span:not(:last-child){font-size:.72rem; letter-spacing:.04em; padding:4px 11px; border:1px solid rgba(255,255,255,.4); border-radius:999px; background:rgba(10,25,17,.28);}
     .hero-actions{margin-top:22px; gap:10px; flex-wrap:nowrap;}
     .hero-actions .btn{flex:1; justify-content:center; padding:14px 10px; font-size:.9rem; white-space:nowrap;}
     .brand-name{font-size:1.08rem;}
@@ -574,6 +581,7 @@
   @media (prefers-reduced-motion:reduce){.hero-booking,.contact-cta .btn-primary{animation:none}.mosaic figure,.extra-grid figure{transition:none}}
 
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Honey Green Acres Homestay","description":"Cottages and dormitories inside a coffee estate in Chikmagalur, with a kids' pool, dining hall and bonfire evenings.","image":"https://kiransamantha.github.io/Homestay/images/og-image.jpg","telephone":["+918861746548","+919480490392"],"priceRange":"₹2,000 – ₹5,000","address":{"@type":"PostalAddress","streetAddress":"Kumaragiri, Halasabalu, Mallenahalli","addressLocality":"Chikmagalur","addressRegion":"Karnataka","postalCode":"577131","addressCountry":"IN"}}</script>
 <noscript><style>.reveal,.hero-eyebrow,.hero h1,.hero-sub,.hero-tags,.hero-actions,.scroll-cue{opacity:1 !important;transform:none !important;animation:none !important;}</style></noscript>
 </head>
 <body>
@@ -612,8 +620,8 @@
   <div class="hero-media">
     <img
       src="images/hero.jpg"
-      srcset="images/hero-xs.jpg 800w, images/hero-sm.jpg 1100w, images/hero.jpg 1672w"
-      sizes="100vw"
+      srcset="images/hero-sm.jpg 1100w, images/hero.jpg 1672w"
+      sizes="(max-width:900px) 200vw, 100vw"
       alt="Golden hour view of the main house and spiral stone courtyard at Honey Green Acres, framed by tall trees"
       fetchpriority="high">
   </div>
